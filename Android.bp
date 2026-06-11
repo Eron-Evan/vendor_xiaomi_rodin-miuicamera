@@ -98,14 +98,14 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libgui_shim_miuicamera",
-                "libvndksupport",
+                "libbinder",
                 "libcamera_client",
                 "libcamera_metadata",
-                "libgui",
-                "libbinder",
-                "libutils",
                 "libcutils",
+                "libgui",
                 "liblog",
+                "libutils",
+                "libvndksupport",
                 "libxml2",
                 "libc++",
                 "libc",
@@ -218,4 +218,12 @@ android_app_import {
     },
     privileged: true,
     system_ext_specific: true,
+}
+
+dex_import {
+    name: "mediatek-framework",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system/framework/mediatek-framework.jar",
+    ],
 }
