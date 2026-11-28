@@ -298,7 +298,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder",
                 "libutils",
-                "libcutils",
                 "libc++",
                 "libc",
                 "libm",

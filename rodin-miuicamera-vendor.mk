@@ -64,8 +64,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/164_fc400.png:$(TARGET_COPY_OUT_ODM)/etc/camera/164_fc400.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/165_c_50d.png:$(TARGET_COPY_OUT_ODM)/etc/camera/165_c_50d.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/166_revert.png:$(TARGET_COPY_OUT_ODM)/etc/camera/166_revert.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/72.png:$(TARGET_COPY_OUT_ODM)/etc/camera/72.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/73.png:$(TARGET_COPY_OUT_ODM)/etc/camera/73.png \
+    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/167_cc.png:$(TARGET_COPY_OUT_ODM)/etc/camera/167_cc.png \
+    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/168_nc.png:$(TARGET_COPY_OUT_ODM)/etc/camera/168_nc.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/AIGesture/buling_1s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_1s.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/AIGesture/buling_2s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_2s.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/AIGesture/buling_3s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_3s.png \
@@ -91,18 +91,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/AIGesture/heart_5s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/heart_5s.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/AIGesture/heart_6s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/heart_6s.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/AIGesture/thumbup_3s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/thumbup_3s.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_l_brs.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_l_brs.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_l_chr.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_l_chr.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_l_cls.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_l_cls.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_l_cnt.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_l_cnt.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_l_etn.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_l_etn.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_l_ia.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_l_ia.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_l_tel.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_l_tel.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_normal_blue.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_normal_blue.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_normal_bright.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_normal_bright.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_normal_dark.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_normal_dark.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_normal_dark_high.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_normal_dark_high.png \
-    vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/lut_normal_natural.png:$(TARGET_COPY_OUT_ODM)/etc/camera/lut_normal_natural.png \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/xiaomi/watermark/MiSans-Demibold.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSans-Demibold.ttf \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/xiaomi/watermark/MiSans-Medium.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSans-Medium.ttf \
     vendor/xiaomi/rodin-miuicamera/proprietary/odm/etc/camera/xiaomi/watermark/MiSans-Regular.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSans-Regular.ttf \
